@@ -957,6 +957,10 @@
         window.clearInterval(teamChatRefreshTimer);
         if (profilePhotoUrl) URL.revokeObjectURL(profilePhotoUrl);
       });
+      const requestedPanel = new URLSearchParams(window.location.search).get('panel');
+      if (token && requestedPanel) {
+        document.querySelector(`.dashboard-management-link[data-panel="${CSS.escape(requestedPanel)}"]`)?.click();
+      }
       if (token) {
         loadDashboard().then(loadTeamChat);
         loadAttendanceStatus();

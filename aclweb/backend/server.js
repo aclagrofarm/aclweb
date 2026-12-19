@@ -2123,6 +2123,44 @@ app.get('/api/admin/dashboard', requireAdmin, async (req, res) => {
   }
 });
 
+const investmentApplicationStatuses = ['new', 'contacted', 'under_review', 'approved', 'rejected'];
+
+app.get('/api/admin/investment-applications', requireAdmin, async (req, res) => {
+  try {
+    const result = await pool.query(
+      `SELECT id, full_name, phone, email, district, municipality, sector, investment_amount,
+              partnership_model, message, status, internal_notes, created_at, updated_at
+       FROM investment_applications
+       ORDER BY created_at DESC, id DESC`
+    );
+    res.json({ ok: true, data: result.rows });
+  } catch (error) {
+    res.status(500).json({ ok: false, message: 'Unable to load investment applications.' });
+  }
+});
+
+app.patch('/api/admin/investment-applications/:id', requireAdmin, async (req, res) => {
+  const id = parsePositiveInteger(req.params.id);
+  if (!id) return res.status(400).json({ ok: false, message: 'A valid investment application is required.' });
+  const status = String(req.body?.status || '').trim();
+  const internalNotes = String(req.body?.internalNotes || '').trim();
+  if (!investmentApplicationStatuses.includes(status)) {
+    return res.status(400).json({ ok: false, message: 'Choose a valid application status.' });
+  }
+  if (internalNotes.length > 2000) return res.status(400).json({ ok: false, message: 'Internal notes must be 2000 characters or fewer.' });
+  try {
+    const result = await pool.query(
+      `UPDATE investment_applications SET status=$1, internal_notes=$2, updated_at=NOW() WHERE id=$3
+       RETURNING id, status, internal_notes, updated_at`,
+      [status, internalNotes || null, id]
+    );
+    if (!result.rows[0]) return res.status(404).json({ ok: false, message: 'Investment application not found.' });
+    res.json({ ok: true, data: result.rows[0], message: 'Investment application saved.' });
+  } catch (error) {
+    res.status(500).json({ ok: false, message: 'Unable to save investment application.' });
+  }
+});
+
 app.get('/api/admin/inquiries', requireAdmin, async (req, res) => {
   try {
     const result = await pool.query(

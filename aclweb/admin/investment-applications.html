@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="../assets/images/logo3.png" />
-    <title>ACL AGRO FROM</title>
+    <title>Investment Applications | ACL Agro Farm</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/components.css" />
     <link rel="stylesheet" href="../css/forms.css" />
@@ -13,31 +13,189 @@
     <div class="admin-shell">
       <aside class="admin-sidebar">
         <h2>ACL Admin</h2>
-        <nav>
-          <a href="dashboard.html">Dashboard</a>
-          <details class="admin-nav-group">
-            <summary>User Management</summary>
-            <div class="admin-nav-submenu">
-              <a href="user-management.html#customers">My Customers</a>
-              <a href="customer-projects.html">Project Approvals</a>
-            </div>
-          </details>
-          <details class="admin-nav-group" open>
-            <summary>Web Support</summary>
-            <div class="admin-nav-submenu">
-              <a href="branches.html">Branches</a>
-              <a href="services.html">Services</a>
-              <a href="projects.html">Projects</a>
-              <a href="blog.html">Blog</a>
-              <a href="gallery.html">Gallery</a>
-              <a href="inquiries.html">Inquiries</a>
-              <a href="investment-applications.html" aria-current="page">Investment Applications</a>
-            </div>
-          </details>
-        </nav>
+        <nav></nav>
       </aside>
-      <main class="admin-content"><div class="section-header"><div><div class="meta-badge">Investment</div><h1 style="margin-top: 14px;">Investment Applications</h1></div><button class="btn">Add Note</button></div><div class="table-wrap"><table><thead><tr><th>Applicant</th><th>Sector</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td>Sample Investor</td><td>Dairy Farming</td><td>NPR 200,000</td><td>New</td></tr></tbody></table></div></main>
+      <main class="admin-content agent-applications-page">
+        <div class="section-header">
+          <div>
+            <div class="meta-badge">Investment</div>
+            <h1 style="margin-top: 14px;">Investment Applications</h1>
+          </div>
+          <div class="agent-application-filters">
+            <label>Search<input id="investment-search" type="search" placeholder="Name, phone, email, sector or reference" /></label>
+            <label>Status<select id="investment-status-filter"><option value="">All statuses</option></select></label>
+          </div>
+        </div>
+        <p id="investment-status" class="small-text" role="status" aria-live="polite">Loading applications…</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Applicant</th><th>Contact</th><th>Location</th><th>Sector</th><th>Amount</th><th>Submitted</th><th>Details</th><th>Review</th></tr></thead>
+            <tbody id="investment-list"></tbody>
+          </table>
+        </div>
+      </main>
     </div>
+    <script src="../js/admin-nav.js"></script>
     <script src="../js/admin-permissions.js"></script>
+    <script>
+      const token = sessionStorage.getItem('acl_admin_token');
+      if (!token) window.location.replace('index.html');
+
+      const tableBody = document.querySelector('#investment-list');
+      const statusMessage = document.querySelector('#investment-status');
+      const searchInput = document.querySelector('#investment-search');
+      const statusFilter = document.querySelector('#investment-status-filter');
+      const statusLabels = { new: 'New', contacted: 'Contacted', under_review: 'Under review', approved: 'Approved', rejected: 'Rejected' };
+      const money = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
+      const dateFormat = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+      let applications = [];
+
+      for (const [value, label] of Object.entries(statusLabels)) statusFilter.add(new Option(label, value));
+
+      const reference = (application) => `INV-${String(application.id).padStart(6, '0')}`;
+
+      const appendCell = (row, value) => {
+        const cell = document.createElement('td');
+        cell.textContent = value || '—';
+        cell.style.whiteSpace = 'pre-line';
+        row.append(cell);
+        return cell;
+      };
+
+      const request = async (url, options = {}) => {
+        const response = await fetch(url, {
+          ...options,
+          headers: { Authorization: `Bearer ${token}`, ...(options.headers || {}) }
+        });
+        const result = await response.json().catch(() => ({}));
+        if (response.status === 401) {
+          sessionStorage.removeItem('acl_admin_token');
+          sessionStorage.removeItem('acl_admin_user');
+          window.location.replace('index.html');
+          throw new Error('Please sign in again.');
+        }
+        if (!response.ok || !result.ok) throw new Error(result.message || 'Investment application request failed.');
+        return result;
+      };
+
+      const renderApplication = (application) => {
+        const ref = reference(application);
+        const row = document.createElement('tr');
+
+        const applicantCell = document.createElement('td');
+        const name = document.createElement('strong');
+        name.textContent = application.full_name;
+        const refLabel = document.createElement('span');
+        refLabel.className = 'agent-application-reference';
+        refLabel.textContent = ref;
+        applicantCell.append(name, refLabel);
+        row.append(applicantCell);
+
+        appendCell(row, [application.phone, application.email].filter(Boolean).join('\n'));
+        appendCell(row, [application.district, application.municipality].filter(Boolean).join(' · '));
+        appendCell(row, application.sector);
+        appendCell(row, application.investment_amount ? `NPR ${money.format(Number(application.investment_amount))}` : '');
+        appendCell(row, application.created_at ? dateFormat.format(new Date(application.created_at)) : '');
+
+        const detailsCell = document.createElement('td');
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = 'View details';
+        const content = document.createElement('div');
+        content.className = 'agent-application-details';
+        const model = document.createElement('p');
+        model.textContent = `Partnership model: ${application.partnership_model || 'Not provided'}`;
+        const message = document.createElement('p');
+        message.textContent = application.message || 'No additional message.';
+        content.append(model, message);
+        details.append(summary, content);
+        detailsCell.append(details);
+        row.append(detailsCell);
+
+        const reviewCell = document.createElement('td');
+        reviewCell.className = 'agent-review-cell';
+        const controls = document.createElement('div');
+        controls.className = 'agent-review-controls';
+        const statusSelect = document.createElement('select');
+        statusSelect.setAttribute('aria-label', `Status for ${ref}`);
+        for (const [value, label] of Object.entries(statusLabels)) {
+          const option = new Option(label, value);
+          option.selected = value === application.status;
+          statusSelect.add(option);
+        }
+        const notes = document.createElement('textarea');
+        notes.rows = 2;
+        notes.maxLength = 2000;
+        notes.placeholder = 'Internal note';
+        notes.setAttribute('aria-label', `Internal note for ${ref}`);
+        notes.value = application.internal_notes || '';
+        const saveButton = document.createElement('button');
+        saveButton.type = 'button';
+        saveButton.className = 'btn secondary';
+        saveButton.textContent = 'Save review';
+        saveButton.addEventListener('click', async () => {
+          saveButton.disabled = true;
+          statusMessage.textContent = `Saving ${ref}…`;
+          try {
+            const result = await request(`/api/admin/investment-applications/${application.id}`, {
+              method: 'PATCH',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ status: statusSelect.value, internalNotes: notes.value })
+            });
+            Object.assign(application, result.data);
+            statusMessage.textContent = `Review saved for ${ref}.`;
+          } catch (error) {
+            statusMessage.textContent = error.message;
+          } finally {
+            saveButton.disabled = false;
+          }
+        });
+        controls.append(statusSelect, notes, saveButton);
+        reviewCell.append(controls);
+        row.append(reviewCell);
+        return row;
+      };
+
+      const render = () => {
+        const term = searchInput.value.trim().toLowerCase();
+        const status = statusFilter.value;
+        const visible = applications.filter((application) => {
+          if (status && application.status !== status) return false;
+          if (!term) return true;
+          return [reference(application), application.full_name, application.phone, application.email, application.sector, application.district]
+            .filter(Boolean).some((value) => String(value).toLowerCase().includes(term));
+        });
+        tableBody.replaceChildren();
+        if (!visible.length) {
+          const row = document.createElement('tr');
+          const cell = document.createElement('td');
+          cell.colSpan = 8;
+          cell.textContent = applications.length ? 'No applications match these filters.' : 'No investment applications yet.';
+          row.append(cell);
+          tableBody.append(row);
+        } else {
+          for (const application of visible) tableBody.append(renderApplication(application));
+        }
+        const total = applications.length;
+        statusMessage.textContent = visible.length === total
+          ? `${total} investment application${total === 1 ? '' : 's'}`
+          : `Showing ${visible.length} of ${total} investment applications`;
+      };
+
+      const loadApplications = async () => {
+        statusMessage.textContent = 'Loading applications…';
+        try {
+          const result = await request('/api/admin/investment-applications');
+          applications = result.data || [];
+          render();
+        } catch (error) {
+          statusMessage.textContent = error.message;
+        }
+      };
+
+      searchInput.addEventListener('input', render);
+      statusFilter.addEventListener('change', render);
+      if (token) loadApplications();
+    </script>
   </body>
 </html>

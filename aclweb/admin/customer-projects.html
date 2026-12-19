@@ -80,6 +80,7 @@
         </section>
       </main>
     </div>
+    <script src="../js/admin-nav.js"></script>
     <script src="../js/admin-permissions.js"></script>
     <script>
       const token = sessionStorage.getItem('acl_admin_token');
@@ -103,7 +104,7 @@
       const completedView = new URLSearchParams(window.location.search).get('view') === 'completed';
       document.title = `${completedView ? 'My Projects' : 'Project Approvals'} | ACL Agro Farm`;
       document.querySelector('#project-page-title').textContent = completedView ? 'My Projects' : 'Project Approvals';
-      document.querySelector(completedView ? '#my-projects-nav' : '#project-approvals-nav').setAttribute('aria-current', 'page');
+      document.querySelector(completedView ? '#my-projects-nav' : '#project-approvals-nav')?.setAttribute('aria-current', 'page');
       let projects = [];
       let activeProject = null;
       let selectedReviewStepNumber = null;

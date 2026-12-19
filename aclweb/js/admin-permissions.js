@@ -7,7 +7,6 @@
     'dashboard.html': 'dashboard',
     'inventory.html': 'inventory',
     'agent-applications.html': 'agent_applications',
-    'agent-applications.html': 'agent_applications',
     'database-backups.html': 'database_backup',
     'activity-logs.html': 'activity_logs',
     'user-management.html': 'customers',
