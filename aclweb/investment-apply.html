@@ -1,82 +1,149 @@
 <!DOCTYPE html>
-<html lang="np">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="assets/images/logo3.png" />
-    <title>ACL AGRO FROM</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/forms.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-    <script src="js/translations.js"></script>
-    <script src="js/language.js"></script>
-  </head>
-  <body>
-        <div class="topbar">
-      <div class="container topbar-inner">
-        <span>Better Agriculture, Brighter Future.</span>
-        <div class="topbar-links">
-          <a href="admin/index.html">Admin Panel</a>
-          <a href="customer-login.html">User Login</a>
-        </div>
-      </div>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Apply for Investment | ACL Agro Farm Ltd.</title>
+<meta name="claude:search" content="Application form page for farmers and investors to apply for an agriculture partnership, with a floating-label form and a side panel describing the next steps." />
+<meta name="description" content="Apply to become an ACL partner farmer or investor. Submit your details and our team will contact you within one working day." />
+<meta name="theme-color" content="#0b6b3a" />
+<meta property="og:title" content="Apply for Investment | ACL Agro Farm Ltd." />
+<meta property="og:description" content="Apply to become an ACL partner farmer or investor. Submit your details and our team will contact you within one working day." />
+<meta property="og:image" content="https://aclagrofarm.com/assets/images/og-default.jpg" />
+<link rel="icon" type="image/png" href="assets/images/logo3.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/acl.css" />
+</head>
+<body>
+<div id="prog"></div>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".18"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15zM5 19l8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 14.5a3 3 0 0 0 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 20v-5h6v5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7L4 17M9 4l3 2 3-2M9 20l3-2 3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cow" viewBox="0 0 24 24"><path d="M6 8c-2 0-3-2-3-3 2 0 3 1 3.5 2M18 8c2 0 3-2 3-3-2 0-3 1-3.5 2M6.5 7h11l1 7c0 3.5-3 6-6.5 6s-6.5-2.5-6.5-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="15.5" r=".9" fill="currentColor"/><circle cx="14" cy="15.5" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M3 12c3-5 9-6 13-3l5-3v12l-5-3c-4 3-10 2-13-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="11" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-4 3-7 8-7 0 5-3 7-8 7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.5-4 3.3-6 6.5-6s6 2 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.3 2.5 3.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="10" y="10" width="4" height="4" fill="currentColor"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z M4 19V5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8zM10 15V9l5.2 3z"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3c.4 2.3 1.8 3.8 4 4v3.2a7.4 7.4 0 0 1-4-1.2v6.6A5.6 5.6 0 1 1 11 10v3.3a2.4 2.4 0 1 0 2.2 2.4V3z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h3v1.7c.6-1 1.8-2 3.8-2 3.4 0 4.2 2.2 4.2 5.2V21h-3v-6.3c0-1.6-.3-3-2.1-3S12 13 12 14.6V21H9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.3-8.2L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="top"><div class="w">
+  <div class="tl">
+    <span><svg><use href="#i-phone"/></svg><a href="tel:+9779812093798">+977-9812093798</a></span>
+    <span><svg><use href="#i-mail"/></svg><a href="mailto:info@aclagrofarm.com">info@aclagrofarm.com</a></span>
+    <span><svg><use href="#i-pin"/></svg>Dillibazar, Kathmandu</span>
+  </div>
+  <div class="tl"><a href="customer-login.html">User Login</a><a href="admin/index.html">Admin</a></div>
+</div></div>
+
+<header class="nav" id="nav"><div class="w">
+  <a href="index.html" class="brand" aria-label="ACL Agro Farm Ltd. home">
+    <img src="assets/images/home/logo-clean.png" alt="ACL Agro – Better Agriculture, Brighter Future" width="186" height="56" />
+  </a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <ul class="menu" id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="investment.html" class="on">Investment</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html" class="cta">Contact Us</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section class="hero phero" id="hero">
+  <div class="slides" aria-hidden="true"><div class="slide on" style="background-image:url('assets/images/home/s6.webp')"></div></div>
+  <div class="hero-sun" aria-hidden="true"><div class="rays"></div><div class="core"></div></div>
+  <canvas id="leaves" aria-hidden="true"></canvas>
+  <div class="w">
+    <nav class="crumb fade-up fu1" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="investment.html">Investment</a><span>/</span><b>Apply</b></nav>
+    
+    <h1><span class="ln"><span>Start your farm</span></span><span class="ln"><span class="gold">partnership today.</span></span></h1>
+    <p class="sub fade-up fu3">It takes less than two minutes. Share your details and our partnership team will get back to you within one working day.</p>
+    
+  </div>
+  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40c240 40 480 40 720 10s480-40 720 0v30H0z" fill="#fbf8f1"/></svg></div>
+</section>
+
+<section class="sec alt"><div class="w split2" style="align-items:start;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)">
+  <div class="formcard rv l">
+    <span class="eyebrow">Application Form</span>
+    <h2 class="h2" style="font-size:clamp(1.5rem,2.6vw,2rem)">Tell us about yourself and your land</h2>
+    <form class="f" data-form="investment" novalidate>
+      <div class="fld"><input id="fullName" name="fullName" placeholder=" " required /><label for="fullName">Full name *</label></div>
+      <div class="fld"><input id="phone" name="phone" type="tel" placeholder=" " required /><label for="phone">Phone number *</label></div>
+      <div class="fld"><input id="email" name="email" type="email" placeholder=" " /><label for="email">Email (optional)</label></div>
+      <div class="fld"><input id="district" name="district" placeholder=" " required /><label for="district">District *</label></div>
+      <div class="fld"><input id="municipality" name="municipality" placeholder=" " /><label for="municipality">Municipality</label></div>
+      <div class="fld"><select id="farmingSector" name="farmingSector" required><option value="">Select a sector</option><option>Integrated Farm (Partner Farmer)</option><option>Hydroponic Farming</option><option>City Rooftop Farming</option><option>Greenhouse Farming</option><option>Dairy Farming</option><option>Goat Farming</option><option>Poultry Farming</option><option>Fodder Production</option><option>Cold Storage</option></select><label for="farmingSector">Interested sector *</label></div>
+      <div class="fld"><input id="investmentAmount" name="investmentAmount" type="number" min="10000" placeholder=" " required /><label for="investmentAmount">Proposed investment (NPR) *</label></div>
+      <div class="fld"><select id="partnershipModel" name="partnershipModel"><option value="">Select a model</option><option>Partner Farmer (5 kattha, 60/40)</option><option>Project-Based Collaboration</option><option>Operational Partnership</option><option>Equipment or Infrastructure</option><option>Equity Partnership</option></select><label for="partnershipModel">Preferred partnership model</label></div>
+      <div class="fld full"><textarea id="message" name="message" placeholder=" "></textarea><label for="message">Land size, location and anything else we should know</label></div>
+      <label class="chk"><input id="privacyConsent" name="privacyConsent" type="checkbox" required /><span>I agree that ACL Agro Farm Ltd. may process the information I provide according to the <a href="privacy-policy.html" style="color:var(--g7);font-weight:700">privacy policy</a>.</span></label>
+      <button class="btn btn-green" type="submit">Submit Application <svg><use href="#i-arrow"/></svg></button>
+      <div class="application-reference"></div>
+    </form>
+  </div>
+  <aside class="ct-info side rv r">
+    <span class="eyebrow" style="color:var(--sun)">What happens next</span>
+    <h3 style="font-size:1.3rem;margin:10px 0 4px;position:relative;z-index:1">Four simple steps</h3>
+    <ol style="position:relative;z-index:1">
+      <li><div><b>We call you</b>Our team contacts you within one working day.</div></li>
+      <li><div><b>Site visit</b>We check your land, water and road access.</div></li>
+      <li><div><b>Plan &amp; agreement</b>You receive a clear farm plan and written terms.</div></li>
+      <li><div><b>Farm setup</b>We build the farm and you start producing.</div></li>
+    </ol>
+    <div class="ct-row"><span class="ico"><svg><use href="#i-phone"/></svg></span><div><small>Questions? Call or WhatsApp</small><a href="tel:+9779812093798">+977-9812093798</a></div></div>
+    <p class="risk2" style="position:relative;z-index:1">Agricultural investment carries risk; returns are not guaranteed. Terms and agreement apply. ACL Agro Farm Ltd., Kathmandu</p>
+  </aside>
+</div></section>
+
+</main>
+
+<footer><div class="w">
+  <div class="ft">
+    <div>
+      <a href="index.html" class="brand" style="display:inline-flex"><img src="assets/images/home/logo-clean.png" alt="ACL Agro logo" width="186" height="56" /></a>
+      <p style="margin-top:18px;font-size:.92rem">Building Nepal's integrated agriculture network: modern farms, hydroponics, rooftop gardens and cold storage, with farmers as partners.</p>
     </div>
-<header class="header">
-      <div class="container navbar">
-        <a href="index.html" class="brand"><img src="assets/images/logo1.jpg" alt="ACL Agro Farm logo" class="brand-mark" /></a>
-        <nav aria-label="Main navigation">
-          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">â˜°</button>
-          <ul class="nav-menu">
-            <li><a class="nav-link" href="index.html">Home</a></li>
-            
-            <li class="nav-item has-dropdown"><a class="nav-link" href="services.html">Services â–¾</a><div class="dropdown"><a href="dairy-farming.html">Dairy Farming</a><a href="poultry-farming.html">Poultry Farming</a><a href="goat-farming.html">Goat Farming</a><a href="hydroponic-farming.html">Hydroponic &amp; Aeroponic Farming</a><a href="greenhouse-farming.html">Greenhouse Farming</a><a href="fodder-production.html">Fodder Production</a><a href="cold-storage.html">Cold Storage</a></div></li>
-            <li><a class="nav-link" href="projects.html">Projects</a></li>
-            
-            
-            <li><a class="nav-link" href="blog.html">Blog</a></li>
-            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
-            <li><a class="nav-link" href="contact.html">Contact</a></li>
-            <li><a class="nav-link" href="faq.html">FAQ</a></li><li><a class="nav-link" href="about.html">About Us</a></li>
-            <li class="quick-chat-item"><a class="quick-chat-link" href="https://wa.me/9779812093798?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20ACL%20Agro%20Farm." target="_blank" rel="noopener noreferrer"><span class="quick-chat-icon" aria-hidden="true">â˜</span><span>Quick Chat</span></a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+    <div><h6>Company</h6><ul><li><a href="about.html">About Us</a></li><li><a href="projects.html">Projects</a></li><li><a href="investment.html">Investment</a></li><li><a href="agent-apply.html">Become an Agent</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div><h6>Services</h6><ul><li><a href="services.html">Modern Farming</a></li><li><a href="hydroponic-farming.html">Hydroponic Farming</a></li><li><a href="services.html">Rooftop Farming</a></li><li><a href="cold-storage.html">Cold Storage</a></li><li><a href="dairy-farming.html">Dairy Farming</a></li><li><a href="fodder-production.html">Fodder Production</a></li></ul></div>
+    <div><h6>Contact</h6><ul><li>Dillibazar, Kathmandu, Nepal</li><li><a href="tel:+9779812093798">+977-9812093798</a></li><li><a href="mailto:info@aclagrofarm.com">info@aclagrofarm.com</a></li><li><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="fb"><span>© <span id="yr">2026</span> ACL Agro Farm Ltd. All rights reserved.</span><span>Green Farm · Healthy Life · Prosperous Future</span></div>
+</div></footer>
 
-    <section class="page-header"><div class="container"><h1>Investment Application</h1><p>Share your interest in partnership opportunities with ACL Agro Farm Ltd.</p></div></section>
+<a class="wa" href="https://wa.me/9779812093798?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20ACL%20Agro%20Farm." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<button class="totop" id="totop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
-    <main class="section">
-      <div class="container form-wrap">
-        <div class="form-card">
-          <form data-form="investment">
-            <div class="form-row">
-              <div class="form-group"><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" required /></div>
-              <div class="form-group"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" required /></div>
-              <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" /></div>
-              <div class="form-group"><label for="district">District</label><input id="district" name="district" type="text" required /></div>
-              <div class="form-group"><label for="municipality">Municipality</label><input id="municipality" name="municipality" type="text" /></div>
-              <div class="form-group"><label for="farmingSector">Interested Farming Sector</label><select id="farmingSector" name="farmingSector" required><option value="">Select sector</option><option>Dairy Farming</option><option>Poultry Farming</option><option>Goat Farming</option><option>Hydroponic Farming</option><option>Aeroponic Farming</option><option>Greenhouse Farming</option><option>Cold Storage</option><option>Fodder Production</option></select></div>
-              <div class="form-group"><label for="investmentAmount">Proposed Investment Amount (NPR)</label><input id="investmentAmount" name="investmentAmount" type="number" min="10000" required /></div>
-              <div class="form-group"><label for="partnershipModel">Preferred Partnership Model</label><select id="partnershipModel" name="partnershipModel"><option value="">Select model</option><option>Equity Partnership</option><option>Joint Venture</option><option>Operational Partnership</option><option>Loan/Return Based</option></select></div>
-              <div class="form-group full"><label for="message">Additional Message</label><textarea id="message" name="message"></textarea></div>
-              <div class="form-group full checkbox-row"><input id="privacyConsent" name="privacyConsent" type="checkbox" required /><label for="privacyConsent">I consent to the processing of my provided information according to the privacy policy.</label></div>
-            </div>
-            <div class="page-cta"><button class="btn" type="submit">Submit Application</button></div>
-            <div class="application-reference"></div>
-          </form>
-        </div>
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-grid"><div><img src="assets/images/logo1.jpg" alt="ACL Agro Farm logo" class="brand-mark" /><p>ACL Agro Farm Ltd. works to improve productivity and rural livelihoods through sustainable agriculture.</p></div><div><h3>Quick Links</h3><ul><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div><div><h3>Services</h3><ul><li><a href="dairy-farming.html">Dairy Farming</a></li><li><a href="poultry-farming.html">Poultry Farming</a></li><li><a href="greenhouse-farming.html">Greenhouse Farming</a></li><li><a href="cold-storage.html">Cold Storage</a></li></ul></div><div><h3>Contact</h3><ul><li>Email: info@aclagrofarm.com</li><li>Phone: +977-9812093798</li><li>Address: Nepal</li><li><a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></li></ul></div></div>
-      <div class="container footer-bottom"><span>Â© 2026 ACL Agro Farm Ltd. All rights reserved.</span><span>Green Farm | Healthy Life | Prosperous Future</span></div>
-    </footer>
-    <script src="js/main.js"></script>
-    <script src="js/forms.js"></script>
-  </body>
+<script src="js/acl.js"></script>
+<script src="js/forms.js"></script>
+</body>
 </html>

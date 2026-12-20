@@ -1,105 +1,169 @@
 <!DOCTYPE html>
-<html lang="np">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="assets/images/logo3.png" />
-    <title>ACL AGRO FROM</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/forms.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-    <script src="js/translations.js"></script>
-    <script src="js/language.js"></script>
-  </head>
-  <body>
-        <div class="topbar">
-      <div class="container topbar-inner">
-        <span>Better Agriculture, Brighter Future.</span>
-        <div class="topbar-links">
-          <a href="admin/index.html">Admin Panel</a>
-          <a href="customer-login.html">User Login</a>
-        </div>
-      </div>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Investment & Partnership | ACL Agro Farm Ltd.</title>
+<meta name="claude:search" content="Investment page for an agriculture company in Nepal explaining the partner farmer model with a 60/40 profit split chart, opportunity areas, partnership models, a six-step process, risk disclosure and FAQ." />
+<meta name="description" content="Partner with ACL Agro Farm: with 5 kattha of land, get up to Rs. 50 Lakh interest-free investment and a 60/40 profit share. Explore investment opportunities." />
+<meta name="theme-color" content="#0b6b3a" />
+<meta property="og:title" content="Investment & Partnership | ACL Agro Farm Ltd." />
+<meta property="og:description" content="Partner with ACL Agro Farm: with 5 kattha of land, get up to Rs. 50 Lakh interest-free investment and a 60/40 profit share. Explore investment opportunities." />
+<meta property="og:image" content="https://aclagrofarm.com/assets/images/og-default.jpg" />
+<link rel="icon" type="image/png" href="assets/images/logo3.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/acl.css" />
+</head>
+<body>
+<div id="prog"></div>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".18"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15zM5 19l8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 14.5a3 3 0 0 0 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 20v-5h6v5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7L4 17M9 4l3 2 3-2M9 20l3-2 3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cow" viewBox="0 0 24 24"><path d="M6 8c-2 0-3-2-3-3 2 0 3 1 3.5 2M18 8c2 0 3-2 3-3-2 0-3 1-3.5 2M6.5 7h11l1 7c0 3.5-3 6-6.5 6s-6.5-2.5-6.5-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="15.5" r=".9" fill="currentColor"/><circle cx="14" cy="15.5" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M3 12c3-5 9-6 13-3l5-3v12l-5-3c-4 3-10 2-13-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="11" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-4 3-7 8-7 0 5-3 7-8 7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.5-4 3.3-6 6.5-6s6 2 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.3 2.5 3.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="10" y="10" width="4" height="4" fill="currentColor"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z M4 19V5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8zM10 15V9l5.2 3z"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3c.4 2.3 1.8 3.8 4 4v3.2a7.4 7.4 0 0 1-4-1.2v6.6A5.6 5.6 0 1 1 11 10v3.3a2.4 2.4 0 1 0 2.2 2.4V3z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h3v1.7c.6-1 1.8-2 3.8-2 3.4 0 4.2 2.2 4.2 5.2V21h-3v-6.3c0-1.6-.3-3-2.1-3S12 13 12 14.6V21H9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.3-8.2L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="top"><div class="w">
+  <div class="tl">
+    <span><svg><use href="#i-phone"/></svg><a href="tel:+9779812093798">+977-9812093798</a></span>
+    <span><svg><use href="#i-mail"/></svg><a href="mailto:info@aclagrofarm.com">info@aclagrofarm.com</a></span>
+    <span><svg><use href="#i-pin"/></svg>Dillibazar, Kathmandu</span>
+  </div>
+  <div class="tl"><a href="customer-login.html">User Login</a><a href="admin/index.html">Admin</a></div>
+</div></div>
+
+<header class="nav" id="nav"><div class="w">
+  <a href="index.html" class="brand" aria-label="ACL Agro Farm Ltd. home">
+    <img src="assets/images/home/logo-clean.png" alt="ACL Agro – Better Agriculture, Brighter Future" width="186" height="56" />
+  </a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <ul class="menu" id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="investment.html" class="on">Investment</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html" class="cta">Contact Us</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section class="hero phero" id="hero">
+  <div class="slides" aria-hidden="true"><div class="slide on" style="background-image:url('assets/images/home/s2.webp')"></div></div>
+  <div class="hero-sun" aria-hidden="true"><div class="rays"></div><div class="core"></div></div>
+  <canvas id="leaves" aria-hidden="true"></canvas>
+  <div class="w">
+    <nav class="crumb fade-up fu1" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>Investment</b></nav>
+    
+    <h1><span class="ln"><span>Invest in farms.</span></span><span class="ln"><span class="gold">Grow with Nepal.</span></span></h1>
+    <p class="sub fade-up fu3">Partner with ACL as a farmer, landowner or investor. We bring capital, technology and a guaranteed buyer, and every rupee is tracked transparently.</p>
+    <div class="pills fade-up fu4"><span><svg><use href="#i-check"/></svg>Up to <b>Rs. 50 Lakh</b> interest-free</span><span><svg><use href="#i-check"/></svg>Profit share <b>60% / 40%</b></span><span><svg><use href="#i-check"/></svg>Company pays the bank EMI</span></div>
+  </div>
+  <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40c240 40 480 40 720 10s480-40 720 0v30H0z" fill="#06331c"/></svg></div>
+</section>
+
+<section class="sec partner" id="partner" style="background:linear-gradient(160deg,var(--g9),var(--g8) 60%,#0d5c34)"><div class="w">
+  <div class="center rv"><span class="eyebrow">Partner Farmer Model</span>
+    <h2 class="h2">You bring the land. <em>We bring everything else.</em></h2>
+    <p class="lead">A simple, transparent model built so that farmers can become self-employed at home instead of leaving for work abroad.</p></div>
+  <div class="pt-grid">
+    <div class="steps" id="steps"><span class="bar"></span>
+      <div class="step rv"><span class="n">01</span><div class="c"><h5>Apply &amp; site visit</h5><p>Share your land details. Our team visits and checks soil, water and road access.</p></div></div>
+      <div class="step rv d1"><span class="n">02</span><div class="c"><h5>Agreement</h5><p>A clear written agreement on roles, investment and profit sharing.</p></div></div>
+      <div class="step rv d2"><span class="n">03</span><div class="c"><h5>We build the farm</h5><p>ACL invests, brings technology and prepares the farm ready to produce.</p></div></div>
+      <div class="step rv d3"><span class="n">04</span><div class="c"><h5>You run it, we support</h5><p>Training, inputs and technical follow-up; the company pays the bank EMI.</p></div></div>
+      <div class="step rv d4"><span class="n">05</span><div class="c"><h5>We buy the produce</h5><p>ACL collects, stores and sells in Nepal and, in time, for export.</p></div></div>
+      <div class="step rv d5"><span class="n">06</span><div class="c"><h5>Share the profit</h5><p>60% to the operating farmer, 40% to the company, recorded in ACL AGRO ERP.</p></div></div>
     </div>
-<header class="header">
-      <div class="container navbar">
-        <a href="index.html" class="brand"><img src="assets/images/logo1.jpg" alt="ACL Agro Farm logo" class="brand-mark" /></a>
-        <nav aria-label="Main navigation">
-          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">â˜°</button>
-          <ul class="nav-menu">
-            <li><a class="nav-link" href="index.html">Home</a></li>
-            
-            <li class="nav-item has-dropdown"><a class="nav-link" href="services.html">Services â–¾</a><div class="dropdown"><a href="dairy-farming.html">Dairy Farming</a><a href="poultry-farming.html">Poultry Farming</a><a href="goat-farming.html">Goat Farming</a><a href="hydroponic-farming.html">Hydroponic &amp; Aeroponic Farming</a><a href="greenhouse-farming.html">Greenhouse Farming</a><a href="fodder-production.html">Fodder Production</a><a href="cold-storage.html">Cold Storage</a></div></li>
-            <li><a class="nav-link" href="projects.html">Projects</a></li>
-            
-            <li><a class="nav-link" href="blog.html">Blog</a></li>
-            <li><a class="nav-link" href="gallery.html">Gallery</a></li>
-            <li><a class="nav-link" href="contact.html">Contact</a></li>
-            <li><a class="nav-link" href="faq.html">FAQ</a></li><li><a class="nav-link" href="about.html">About Us</a></li>
-            <li class="quick-chat-item"><a class="quick-chat-link" href="https://wa.me/9779812093798?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20ACL%20Agro%20Farm." target="_blank" rel="noopener noreferrer"><span class="quick-chat-icon" aria-hidden="true">â˜</span><span>Quick Chat</span></a></li>
-          </ul>
-        </nav>
+    <div class="split rv z">
+      <h4 style="font-size:1.1rem">Profit Sharing</h4>
+      <div class="donut" id="donut">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,.08)"/><circle class="a" cx="100" cy="100" r="80"/><circle class="b" cx="100" cy="100" r="80"/></svg>
+        <div class="mid"><b>60/40</b><small>Profit split</small></div>
       </div>
-    </header>
+      <div class="legend"><span><i style="background:var(--sun)"></i>60% Partner farmer</span><span><i style="background:var(--g5)"></i>40% ACL</span></div>
+      <div class="offer"><span>With just 5 kattha of land</span><b>Investment up to Rs. 50 Lakh, interest-free!</b></div>
+      <a class="btn btn-glass" style="margin-top:20px" href="investment-apply.html">Apply as Partner Farmer <svg><use href="#i-arrow"/></svg></a>
+      <p class="risk2">Agricultural investment carries risk; returns are not guaranteed. Terms and agreement apply. ACL Agro Farm Ltd., Kathmandu</p>
+    </div>
+  </div>
+</div></section>
 
-    <section class="investment-hero page-header"><div class="container"><p class="investment-eyebrow">ACL AGRO FARM LTD. / INVESTMENT OPPORTUNITIES</p><h1>Growing Agriculture.<br /><span>Creating Sustainable Opportunities.</span></h1><p>We welcome enquiries from individuals, businesses, agricultural entrepreneurs, and potential partners interested in responsible agricultural growth in Nepal.</p><div class="investment-hero-actions"><a href="investment-apply.html" class="btn">Discuss a Partnership</a><a href="#opportunity-areas" class="btn btn-outline-light">Request Project Information</a></div></div></section>
+<section class="sec white"><div class="w">
+  <div class="center rv"><span class="eyebrow">Opportunity Areas</span><h2 class="h2">Where you can <em>invest with us</em></h2><p class="lead">Areas we evaluate for partnership, subject to feasibility, approvals and funding.</p></div>
+  <div class="cards c3"><div class="card rv d1"><span class="ico"><svg><use href="#i-cow"/></svg></span><h3>Livestock & Dairy</h3><p>Dairy, goat and duck farming, animal nutrition and farm management.</p></div><div class="card rv d2"><span class="ico"><svg><use href="#i-drop"/></svg></span><h3>Modern Agricultural Systems</h3><p>Greenhouses, hydroponics and aeroponics where technically and commercially right.</p></div><div class="card rv d3"><span class="ico"><svg><use href="#i-leaf"/></svg></span><h3>Fodder & Feed</h3><p>Better fodder supply, feed management and efficient use of farm resources.</p></div><div class="card rv d4"><span class="ico"><svg><use href="#i-snow"/></svg></span><h3>Cold Storage & Infrastructure</h3><p>Storage, irrigation, water management, equipment and farm facilities.</p></div><div class="card rv d1"><span class="ico"><svg><use href="#i-home"/></svg></span><h3>City Rooftop Farming</h3><p>Hydroponic rooftop gardens for homes and buildings in Nepal's cities.</p></div><div class="card rv d2"><span class="ico"><svg><use href="#i-users"/></svg></span><h3>Branch & Agent Partnerships</h3><p>Represent ACL in your district and grow with the national network.</p><a class="more" href="agent-apply.html">Apply as agent <svg><use href="#i-arrow"/></svg></a></div></div>
+</div></section>
 
-    <main class="investment-page">
-      <section class="section investment-intro"><div class="container investment-copy"><p class="investment-eyebrow">01 / OUR APPROACH</p><h2>Practical planning for a stronger farm economy.</h2><p>ACL Agro Farm Ltd. is focused on mixed agriculture and modern farming in Nepal. As the company continues to develop and expand its agricultural activities, we are interested in exploring suitable business partnerships and opportunities that support responsible agricultural growth.</p><p>Our approach is centered on practical planning, transparent communication, effective farm management, and the long-term development of agricultural enterprises.</p><p>We welcome enquiries from individuals, businesses, agricultural entrepreneurs, and potential partners interested in learning more about our proposed projects and collaboration opportunities.</p></div></section>
+<section class="sec alt"><div class="w">
+  <div class="center rv"><span class="eyebrow">Partnership Models</span><h2 class="h2">Choose how you <em>collaborate</em></h2></div>
+  <div class="cards c4"><div class="card rv d1"><span class="ico"><svg><use href="#i-sprout"/></svg></span><span class="tagline">MOST POPULAR</span><h3>Partner Farmer</h3><p>You provide 5+ kattha of land and run the farm; ACL invests, builds, buys the produce and shares profit 60/40.</p></div><div class="card rv d2"><span class="ico"><svg><use href="#i-book"/></svg></span><h3>Project-Based Collaboration</h3><p>Work together on a defined project with agreed goals, responsibilities, budget and reporting.</p></div><div class="card rv d3"><span class="ico"><svg><use href="#i-truck"/></svg></span><h3>Equipment or Infrastructure</h3><p>Contribute equipment, facilities or other resources under a documented agreement.</p></div><div class="card rv d4"><span class="ico"><svg><use href="#i-chart"/></svg></span><h3>Equity or Capital Participation</h3><p>Considered only after review of legal structure, approvals, valuation, ownership terms and applicable law.</p></div></div>
+</div></section>
 
-      <section class="section opportunity-benefits"><div class="container"><div class="investment-section-heading"><p class="investment-eyebrow">02 / WHY ACL AGRO FARM</p><h2>Why Explore Opportunities With ACL Agro Farm Ltd.?</h2></div><div class="opportunity-card-grid">
-        <article class="opportunity-card"><span>01</span><h3>Agriculture-Focused Business</h3><p>Explore opportunities connected with mixed agriculture, livestock management, and modern farming initiatives, subject to project feasibility and actual operational scope.</p></article>
-        <article class="opportunity-card"><span>02</span><h3>Modern Farming Potential</h3><p>Evaluate suitable agricultural technologies and production systems according to local conditions, technical requirements, and market demand.</p></article>
-        <article class="opportunity-card"><span>03</span><h3>Structured Project Planning</h3><p>Each proposed project should be supported by a defined scope, an implementation plan, a realistic budget, and an assessment of operating requirements.</p></article>
-        <article class="opportunity-card"><span>04</span><h3>Transparent Communication</h3><p>We aim to provide clear project information, disclose relevant assumptions, and document agreed responsibilities and financial arrangements.</p></article>
-        <article class="opportunity-card"><span>05</span><h3>Long-Term Development</h3><p>We are interested in exploring opportunities that support responsible business growth, operational improvement, and sustainable agricultural development.</p></article>
-      </div></div></section>
+<section class="sec white"><div class="w">
+  <div class="center rv"><span class="eyebrow">The Process</span><h2 class="h2">How investment <em>works</em></h2></div>
+  <div class="flow" style="--n:6"><div class="fs rv d1"><h4>Enquiry</h4><p>Tell us your interest and preferred sector.</p></div><div class="fs rv d2"><h4>Discussion</h4><p>Scope, goals and needs.</p></div><div class="fs rv d3"><h4>Project Review</h4><p>Feasibility, costs and risks.</p></div><div class="fs rv d4"><h4>Due Diligence</h4><p>Documents, land and finances verified.</p></div><div class="fs rv d5"><h4>Agreement</h4><p>Terms, roles and exit written down.</p></div><div class="fs rv d1"><h4>Launch & Monitor</h4><p>Start only when everything is in place.</p></div></div>
+  <div class="notice rv"><span class="ico"><svg><use href="#i-shield"/></svg></span><div><h4>Transparency & risk disclosure</h4><p>Agriculture and livestock businesses face production, disease, weather, market-price, cost and financing risks. Projections are not guarantees, and ACL never presents an unverified forecast as a guaranteed return. Please review all information and seek independent financial and legal advice before you commit.</p></div></div>
+</div></section>
 
-      <section class="section investment-areas" id="opportunity-areas"><div class="container"><div class="investment-section-heading"><p class="investment-eyebrow">03 / AREAS OF INTEREST</p><h2>Our Agricultural Opportunity Areas</h2></div><div class="investment-area-grid">
-        <article><span>01</span><h3>Livestock and Dairy Farming</h3><p>Explore the feasibility of dairy production, goat farming, duck farming, animal nutrition, and farm-management activities.</p></article>
-        <article><span>02</span><h3>Modern Agricultural Systems</h3><p>Evaluate suitable greenhouse cultivation, hydroponics, aeroponics, and other modern farming methods where technically and commercially appropriate.</p></article>
-        <article><span>03</span><h3>Fodder and Feed Production</h3><p>Explore opportunities to improve fodder availability, animal-feed management, and the efficient use of farm resources.</p></article>
-        <article><span>04</span><h3>Agricultural Infrastructure</h3><p>Assess potential requirements for farm facilities, irrigation, water management, storage, equipment, and related infrastructure.</p></article>
-        <article><span>05</span><h3>Agricultural Business Partnerships</h3><p>Discuss suitable collaboration models for project development, operational support, market access, and agricultural business expansion.</p></article>
-      </div><p class="investment-disclaimer">The opportunity areas above describe potential areas for evaluation. Their availability depends on project readiness, feasibility, approvals, funding, and the company's actual operations.</p></div></section>
+<section class="sec faq"><div class="w fq-grid">
+  <div class="rv l"><span class="eyebrow">Investment FAQ</span><h2 class="h2">Questions investors <em>ask us</em></h2><p class="lead">Need more detail? Our partnership desk will walk you through every step.</p>
+    <a class="btn btn-green" style="margin-top:18px" href="investment-apply.html">Apply Now <svg><use href="#i-arrow"/></svg></a></div>
+  <div class="rv r"><div class="fq"><button type="button" aria-expanded="false"><span>Who can become a partner farmer?</span><i>+</i></button><div class="ans"><div><p>Any farmer or landowner with at least 5 kattha of suitable land can apply. Our team checks the land, water and road access before moving ahead.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>How much does ACL invest?</span><i>+</i></button><div class="ans"><div><p>For a 5 kattha partner farm, investment of up to Rs. 50 Lakh is available interest-free, and the company pays the bank EMI. Exact amounts depend on the farm plan and the written agreement.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>How is the profit shared?</span><i>+</i></button><div class="ans"><div><p>The operating partner farmer receives 60% and ACL receives 40% of the profit. All accounts are recorded in ACL AGRO ERP.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>Are returns guaranteed?</span><i>+</i></button><div class="ans"><div><p>No. Agriculture depends on weather, disease, market prices and operating costs. No return should be assumed unless a legally valid agreement says so.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>Can I review the project budget first?</span><i>+</i></button><div class="ans"><div><p>Yes. Project budgets, assumptions and supporting documents are shared and discussed before any agreement is signed.</p></div></div></div><p class="risk2" style="color:var(--mute)">Agricultural investment carries risk; returns are not guaranteed. Terms and agreement apply. ACL Agro Farm Ltd., Kathmandu</p></div>
+</div></section>
+<div class="cta-band"><div class="w">
+  <div><h3>Your land, our investment. Together, let's build a prosperous Nepal.</h3><p>Talk to our team today. Free consultation for landowners and farmers.</p></div>
+  <a class="btn btn-green" href="tel:+9779812093798"><svg><use href="#i-phone"/></svg> +977-9812093798</a>
+</div></div>
 
-      <section class="section partnership-models"><div class="container"><div class="investment-section-heading"><p class="investment-eyebrow">04 / COLLABORATION</p><h2>Partnership Models</h2><p>Depending on the project and applicable legal requirements, potential collaboration may be explored through the following models:</p></div><div class="model-grid">
-        <article><h3>Project-Based Collaboration</h3><p>Cooperation on a defined agricultural project with agreed objectives, responsibilities, budget, and reporting arrangements.</p></article>
-        <article><h3>Operational Partnership</h3><p>Collaboration in farm management, technical operations, production planning, or other agreed business activities.</p></article>
-        <article><h3>Equipment or Infrastructure Partnership</h3><p>Cooperation involving suitable agricultural equipment, infrastructure, or other resources under a documented agreement.</p></article>
-        <article><h3>Equity or Capital Participation</h3><p>Any shareholding or capital-participation arrangement would be considered only after reviewing the company's legal structure, approvals, valuation, ownership terms, and applicable laws.</p></article>
-      </div><p class="investment-disclaimer">No partnership or investment arrangement is confirmed until the relevant parties have completed due diligence and signed the required documents.</p></div></section>
+</main>
 
-      <section class="section process-section"><div class="container"><div class="investment-section-heading"><p class="investment-eyebrow">05 / NEXT STEPS</p><h2>How the Process Works</h2></div><div class="process-grid">
-        <article><strong>01</strong><h3>Submit an Enquiry</h3><p>Tell us about your interests, experience, preferred agricultural sector, and proposed form of collaboration.</p></article>
-        <article><strong>02</strong><h3>Initial Discussion</h3><p>Discuss the project scope, objectives, operational needs, and potential areas of mutual interest.</p></article>
-        <article><strong>03</strong><h3>Project Review</h3><p>Review available project information, technical feasibility, estimated costs, market assumptions, risks, and implementation requirements.</p></article>
-        <article><strong>04</strong><h3>Due Diligence</h3><p>Verify relevant company documents, project records, land-use arrangements, financial information, permissions, and other material details.</p></article>
-        <article><strong>05</strong><h3>Written Agreement</h3><p>Document the approved scope, capital contributions, responsibilities, profit-and-loss arrangements, reporting requirements, and exit provisions.</p></article>
-        <article><strong>06</strong><h3>Implementation and Monitoring</h3><p>Proceed only after the necessary approvals, funding, agreements, and operational preparations are in place.</p></article>
-      </div></div></section>
+<footer><div class="w">
+  <div class="ft">
+    <div>
+      <a href="index.html" class="brand" style="display:inline-flex"><img src="assets/images/home/logo-clean.png" alt="ACL Agro logo" width="186" height="56" /></a>
+      <p style="margin-top:18px;font-size:.92rem">Building Nepal's integrated agriculture network: modern farms, hydroponics, rooftop gardens and cold storage, with farmers as partners.</p>
+    </div>
+    <div><h6>Company</h6><ul><li><a href="about.html">About Us</a></li><li><a href="projects.html">Projects</a></li><li><a href="investment.html">Investment</a></li><li><a href="agent-apply.html">Become an Agent</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div><h6>Services</h6><ul><li><a href="services.html">Modern Farming</a></li><li><a href="hydroponic-farming.html">Hydroponic Farming</a></li><li><a href="services.html">Rooftop Farming</a></li><li><a href="cold-storage.html">Cold Storage</a></li><li><a href="dairy-farming.html">Dairy Farming</a></li><li><a href="fodder-production.html">Fodder Production</a></li></ul></div>
+    <div><h6>Contact</h6><ul><li>Dillibazar, Kathmandu, Nepal</li><li><a href="tel:+9779812093798">+977-9812093798</a></li><li><a href="mailto:info@aclagrofarm.com">info@aclagrofarm.com</a></li><li><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="fb"><span>© <span id="yr">2026</span> ACL Agro Farm Ltd. All rights reserved.</span><span>Green Farm · Healthy Life · Prosperous Future</span></div>
+</div></footer>
 
-      <section class="section risk-section"><div class="container risk-panel"><div><p class="investment-eyebrow">06 / TRANSPARENCY</p><h2>Transparency and Risk Disclosure</h2></div><div><p>Agriculture and livestock businesses are exposed to production, disease, weather, market-price, operating-cost, financing, and other risks.</p><p>Financial estimates, where available, should be accompanied by their assumptions, cost breakdowns, production estimates, and limitations. Past performance or projected figures do not guarantee future results.</p><p>ACL Agro Farm Ltd. does not represent any unverified financial projection as a guaranteed return. Potential partners should independently review the available information and obtain appropriate financial and legal advice before making a commitment.</p></div></div></section>
+<a class="wa" href="https://wa.me/9779812093798?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20ACL%20Agro%20Farm." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<button class="totop" id="totop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
-      <section class="section faq-section"><div class="container"><div class="investment-section-heading"><p class="investment-eyebrow">07 / QUESTIONS</p><h2>Frequently Asked Questions</h2></div><div class="investment-faq">
-        <details open><summary>Is an investment opportunity currently open?</summary><p>Availability must be confirmed by ACL Agro Farm Ltd. after reviewing the relevant project, its readiness, and applicable requirements.</p></details>
-        <details><summary>What is the minimum investment amount?</summary><p>The minimum amount, if applicable, depends on the specific project and the legally approved arrangement. Please request the relevant project information.</p></details>
-        <details><summary>Are returns guaranteed?</summary><p>No. Agricultural business outcomes depend on operating performance, market conditions, costs, and other risks. No return should be assumed unless a legally valid agreement expressly provides for a specific obligation.</p></details>
-        <details><summary>Can I review the project budget before proceeding?</summary><p>Relevant project budgets, assumptions, and supporting documents may be discussed or shared subject to their availability, verification, and appropriate confidentiality arrangements.</p></details>
-        <details><summary>How can I discuss a partnership?</summary><p>Submit the enquiry form below. Our team can review the information and determine whether a follow-up discussion is appropriate.</p></details>
-      </div></div></section>
+<script src="js/acl.js"></script>
 
-      <section class="section investment-cta"><div class="container"><p class="investment-eyebrow">08 / START A CONVERSATION</p><h2>Interested in exploring agricultural business opportunities in Nepal?</h2><p>Contact ACL Agro Farm Ltd. to discuss your interests, request available project information, or explore a potential collaboration.</p><div class="investment-cta-actions"><a href="investment-apply.html" class="btn">Submit an Investment Enquiry</a><a href="contact.html" class="btn btn-outline-light">Contact Us</a></div><p class="investment-cta-brand"><strong>ACL Agro Farm Ltd.</strong><br /><em>Green Farm | Healthy Life | Prosperous Future</em></p><p class="investment-notice"><strong>Important Notice:</strong> This webpage is intended for general business information and preliminary enquiries. It is not a public offer of securities, a prospectus, a promise of profit, or a guarantee of investment returns. Any investment or shareholding arrangement is subject to verification, due diligence, applicable legal requirements, and definitive written agreements.</p></div></section>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-grid"><div><img src="assets/images/logo1.jpg" alt="ACL Agro Farm logo" class="brand-mark" /><p>ACL Agro Farm Ltd. works to improve productivity and rural livelihoods through sustainable agriculture.</p></div><div><h3>Quick Links</h3><ul><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div><div><h3>Services</h3><ul><li><a href="dairy-farming.html">Dairy Farming</a></li><li><a href="poultry-farming.html">Poultry Farming</a></li><li><a href="greenhouse-farming.html">Greenhouse Farming</a></li><li><a href="cold-storage.html">Cold Storage</a></li></ul></div><div><h3>Contact</h3><ul><li>Email: info@aclagrofarm.com</li><li>Phone: +977-9812093798</li><li>Address: Nepal</li><li><a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></li></ul></div></div>
-      <div class="container footer-bottom"><span>Â© 2026 ACL Agro Farm Ltd. All rights reserved.</span><span>Green Farm | Healthy Life | Prosperous Future</span></div>
-    </footer>
-    <script src="js/main.js"></script>
-  </body>
+</body>
 </html>
