@@ -7,13 +7,13 @@
 <meta name="claude:search" content="Animated home page for an agriculture company website. It has a full-screen photo slider hero, service cards, a partner farmer model with a profit-split chart, a network map, a roadmap timeline, gallery and contact form. Green and sun-yellow farm website landing page." />
 <meta name="description" content="ACL Agro Farm Ltd. – modern farming, hydroponics, city rooftop farming and cold storage across Nepal. Partner with us: we invest, build and buy the produce; you farm and grow." />
 <meta name="theme-color" content="#0b6b3a" />
-<meta property="og:title" content="ACL Agro Farm Ltd. – समृद्ध किसान, समृद्ध नेपाल" />
+<meta property="og:title" content="ACL Agro Farm Ltd. – Prosperous Farmers, Prosperous Nepal" />
 <meta property="og:description" content="Modern farming, hydroponics, rooftop farming and cold storage – building Nepal's integrated agriculture network." />
 <meta property="og:image" content="https://aclagrofarm.com/assets/images/og-default.jpg" />
 <link rel="icon" type="image/png" href="assets/images/logo3.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="preload" as="image" href="assets/images/home/s1.webp" />
 <style>
 /* ================= ACL HOME — START ================= */
@@ -21,8 +21,8 @@
   --g9:#06331c; --g8:#0a4a29; --g7:#0b6b3a; --g6:#12884b; --g5:#1fa85e; --g2:#d7f1e1; --g1:#eef8f1;
   --sun:#f6b417; --sun2:#ff8a1f; --cream:#fbf8f1; --ink:#12261b; --mute:#5b6d62; --line:#e3ebe5;
   --r:18px; --sh:0 18px 50px -20px rgba(6,51,28,.35);
-  --f:'Plus Jakarta Sans','Noto Sans Devanagari',system-ui,sans-serif;
-  --np:'Noto Sans Devanagari','Plus Jakarta Sans',sans-serif;
+  --f:'Plus Jakarta Sans',system-ui,sans-serif;
+  --np:var(--f);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -32,7 +32,7 @@ html{scroll-padding-top:76px}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .np{font-family:var(--np)}
-.w{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.w{width:min(1100px,calc(100% - 48px));margin-inline:auto}
 section{position:relative}
 .sec{padding:clamp(64px,8vw,96px) 0}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--g6)}
@@ -87,9 +87,10 @@ header.nav .w{display:flex;align-items:center;justify-content:space-between;padd
 header.nav.sc{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.25)}
 header.nav.sc .w{padding:8px 0}
 .brand{display:flex;align-items:center;gap:12px}
-.brand{background:#fff;border-radius:14px;padding:4px 10px;box-shadow:0 8px 22px -12px rgba(0,0,0,.35)}
-.brand img{height:54px;width:auto}
-header.nav.sc .brand{box-shadow:none;padding:4px 8px}header.nav.sc .brand img{height:44px}
+.brand{display:flex;align-items:center}
+.brand img{height:56px;width:auto;transition:.4s}
+body:not(.navsc) header.nav .brand img,footer .brand img{filter:brightness(1.22) saturate(1.1) drop-shadow(0 0 8px rgba(255,255,255,.28))}
+header.nav.sc .brand img{height:44px}
 .brand b{display:block;font-size:1.08rem;line-height:1.1;color:var(--g8)}
 .brand small{font-size:.72rem;color:var(--mute);letter-spacing:.04em}
 .menu{display:flex;align-items:center;gap:6px;list-style:none}
@@ -114,16 +115,17 @@ body.navsc header.nav{position:fixed;left:0;right:0;top:0;animation:drop .5s eas
 .slide{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.12)}
 .slide.on{opacity:1;animation:kb 9s ease-out forwards}
 @keyframes kb{from{transform:scale(1.15) translate(1%,1%)}to{transform:scale(1.02) translate(-1%,-1%)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(4,30,16,.92) 0%,rgba(6,51,28,.72) 45%,rgba(6,51,28,.15) 100%),linear-gradient(0deg,rgba(4,30,16,.75),transparent 40%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 50% 55%,rgba(4,30,16,.78),rgba(4,30,16,.55) 60%,rgba(4,30,16,.35)),linear-gradient(0deg,rgba(4,30,16,.8),transparent 45%)}
 #leaves{position:absolute;inset:0;z-index:2;pointer-events:none}
 .hero-sun{position:absolute;right:-140px;top:-140px;width:480px;height:480px;z-index:1;opacity:.55;pointer-events:none}
 .hero-sun .rays{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(rgba(246,180,23,.35) 0 4deg,transparent 4deg 18deg);-webkit-mask:radial-gradient(circle,transparent 120px,#000 121px,transparent 260px);mask:radial-gradient(circle,transparent 120px,#000 121px,transparent 260px);animation:spin 60s linear infinite}
 .hero-sun .core{position:absolute;inset:150px;border-radius:50%;background:radial-gradient(circle,#ffe58a,rgba(246,180,23,.6) 55%,transparent 72%);filter:blur(2px);animation:pulse 5s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.08);opacity:.85}}
-.hero .w{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center}
+.hero .w{position:relative;z-index:3;text-align:center;display:flex;flex-direction:column;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-size:.8rem;font-weight:600}
 .badge i{font-style:normal;background:var(--sun);color:#2a1a00;border-radius:999px;padding:3px 10px;font-size:.72rem;font-weight:800;letter-spacing:.06em}
-.hero h1{font-family:var(--np);font-size:clamp(2rem,min(4.4vw,7vh),3.6rem);line-height:1.22;font-weight:800;margin:16px 0 6px}
+.hero h1{font-size:clamp(1.4rem,2.55vw,2.15rem);line-height:1.2;font-weight:800;margin:20px 0 10px;white-space:nowrap;letter-spacing:-.015em}
+.hero h1 .ln{display:inline-block!important;vertical-align:top;margin:0 .12em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
 .hero.go h1 .ln span{transform:none}
@@ -132,8 +134,12 @@ body.navsc header.nav{position:fixed;left:0;right:0;top:0;animation:drop .5s eas
 .typed{font-size:clamp(1rem,1.6vw,1.2rem);font-weight:600;color:#d8efe1;min-height:1.8em;margin-bottom:10px}
 .typed b{color:var(--sun);border-right:3px solid var(--sun);padding-right:4px;animation:caret .8s step-end infinite}
 @keyframes caret{50%{border-color:transparent}}
-.hero p.sub{max-width:540px;color:rgba(255,255,255,.88);font-size:clamp(.92rem,1.2vw,1.02rem);margin-bottom:24px}
-.hero .acts{display:flex;gap:14px;flex-wrap:wrap}
+.hero p.sub{max-width:660px;margin-inline:auto;color:rgba(255,255,255,.88);font-size:clamp(.92rem,1.2vw,1.02rem);margin-bottom:24px}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.pills span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600}
+.pills b{color:var(--sun)}
+.pills svg{width:16px;height:16px;color:var(--g5)}
 .fade-up{opacity:0;transform:translateY(24px);transition:1s cubic-bezier(.2,.8,.2,1)}
 .hero.go .fade-up{opacity:1;transform:none}
 .hero.go .fu1{transition-delay:.5s}.hero.go .fu2{transition-delay:.7s}.hero.go .fu3{transition-delay:.9s}.hero.go .fu4{transition-delay:1.1s}
@@ -171,8 +177,9 @@ body.navsc header.nav{position:fixed;left:0;right:0;top:0;animation:drop .5s eas
 .stat:last-child{border:0}
 .stat b{display:block;font-size:clamp(1.7rem,2.8vw,2.3rem);font-weight:800;color:var(--g7);line-height:1}
 .stat b sup{font-size:.5em;color:var(--sun2)}
+.stat b.pair i{font-style:normal}.stat b.pair em{font-style:normal;color:var(--line);margin:0 .12em;font-weight:400}
 .stat span{display:block;margin-top:6px;color:var(--ink);font-size:.86rem;font-weight:600}
-.stat small{font-family:var(--np);display:block;color:var(--g6);font-size:.8rem}
+.stat small{display:block;color:var(--g6);font-size:.78rem}
 .stat::before{content:"";position:absolute;left:50%;bottom:0;width:0;height:3px;background:linear-gradient(90deg,var(--g5),var(--sun));transition:.5s;transform:translateX(-50%)}
 .stat:hover::before{width:70%}
 
@@ -389,7 +396,7 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 .faq{background:var(--cream)}
 .fq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
 .fq{border-bottom:1px solid var(--line)}
-.fq button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 4px;cursor:pointer;font-family:var(--np);font-weight:700;font-size:1rem;color:var(--ink);min-height:44px}
+.fq button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 4px;cursor:pointer;font-weight:700;font-size:1rem;color:var(--ink);min-height:44px}
 .fq button:focus-visible{outline:2px solid var(--g5);border-radius:8px}
 .fq button i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--g1);display:grid;place-items:center;font-style:normal;color:var(--g7);font-weight:800;transition:.35s}
 .fq.open button i{transform:rotate(45deg);background:var(--g7);color:#fff}
@@ -426,8 +433,8 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
   .burger.x i:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger.x i:nth-child(2){opacity:0}.burger.x i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   .hero .w,.ab-grid,.pt-grid,.nw-grid,.ct-grid,.fq-grid{grid-template-columns:minmax(0,1fr)}
   .hero{height:auto;min-height:calc(100svh - 34px);max-height:none;padding:100px 0 80px}
-  .hero .hcard{display:none}
-  .hero .w>div{max-width:640px}
+  .hero h1{white-space:normal;font-size:clamp(1.8rem,5.4vw,2.6rem)}
+  .hero h1 .ln{display:block!important}
   .ab-img{margin:0 24px 30px 16px;max-width:560px}
   .rm{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rm::before,.rm .fill{display:none}
@@ -441,7 +448,9 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
   .w{width:calc(100% - 32px)}
   .brand img{height:42px}
   .hero{padding:92px 0 72px}
-  .hero h1{font-size:clamp(1.9rem,8.6vw,2.4rem);margin-top:14px}
+  .hero h1{font-size:clamp(1.8rem,8vw,2.3rem);margin-top:14px}
+  .pills{display:none}
+  .hide-m{display:none}
   .hero p.sub{font-size:.93rem}
   .hero .acts .btn{flex:1 1 100%;justify-content:center}
   .badge{font-size:.72rem}
@@ -531,7 +540,7 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 
 <header class="nav" id="nav"><div class="w">
   <a href="index.html" class="brand" aria-label="ACL Agro Farm Ltd. home">
-    <img src="assets/images/home/logo-wide.webp" alt="ACL Agro – Better Agriculture, Brighter Future" width="124" height="46" />
+    <img src="assets/images/home/logo-clean.png" alt="ACL Agro – Better Agriculture, Brighter Future" width="186" height="56" />
   </a>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   <ul class="menu" id="menu">
@@ -559,32 +568,21 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
   <div class="hero-sun" aria-hidden="true"><div class="rays"></div><div class="core"></div></div>
   <canvas id="leaves" aria-hidden="true"></canvas>
   <div class="w">
-    <div>
-      <span class="badge fade-up fu1"><i>NEW</i><span class="np">नेपालको नम्बर १ एकीकृत कृषि नेटवर्क तर्फ</span></span>
-      <h1>
-        <span class="ln"><span>समृद्ध किसान,</span></span>
-        <span class="ln"><span>समृद्ध नेपाल,</span></span>
-        <span class="ln"><span class="gold">समृद्ध भविष्य।</span></span>
-      </h1>
-      <div class="typed fade-up fu2">We build <b id="typed">Modern Farms</b></div>
-      <p class="sub fade-up fu3">ACL Agro Farm Ltd. brings investment, technology and a guaranteed market together, so Nepali farmers can earn at home. From hydroponics and rooftop gardens to cold storage, we are building one connected agriculture network for the whole country.</p>
-      <div class="acts fade-up fu4">
-        <a class="btn btn-sun" href="#partner">Become a Partner Farmer <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-glass" href="#services">Explore Services</a>
-      </div>
+    <span class="badge fade-up fu1"><i>ACL</i>Toward Nepal's No. 1 <span class="hide-m">Integrated </span>Agriculture Network</span>
+    <h1 id="hh">
+      <span class="ln"><span>Prosperous Farmers,</span></span><span class="ln"><span>Prosperous Nepal,</span></span><span class="ln"><span class="gold">Prosperous Future.</span></span>
+    </h1>
+    <div class="typed fade-up fu2">We build <b id="typed">Modern Farms</b></div>
+    <p class="sub fade-up fu3">ACL Agro Farm Ltd. brings investment, technology and a guaranteed market together, so Nepali farmers can earn at home. From hydroponics and rooftop gardens to cold storage, we are building one connected agriculture network for the whole country.</p>
+    <div class="acts fade-up fu4">
+      <a class="btn btn-sun" href="#partner">Become a Partner Farmer <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-glass" href="#services">Explore Services</a>
     </div>
-    <aside class="hcard fade-up fu3" aria-label="Partnership offer">
-      <h4>Partner Farmer Offer</h4>
-      <div class="big np"><b>रु. ५० लाख</b>सम्मको लगानी, बिना ब्याज</div>
-      <ul>
-        <li><svg><use href="#i-check"/></svg>५ कट्ठा जग्गा भए पुग्छ</li>
-        <li><svg><use href="#i-check"/></svg>फार्म, प्रविधि र लगानी कम्पनीको</li>
-        <li><svg><use href="#i-check"/></svg>बैंक EMI कम्पनीले तिर्छ</li>
-        <li><svg><use href="#i-check"/></svg>उत्पादन कम्पनीले किन्छ, नाफा ६०/४०</li>
-      </ul>
-      <a class="btn btn-sun" href="investment-apply.html">आवेदन दिनुहोस् <svg><use href="#i-arrow"/></svg></a>
-      <p class="risk">कृषि लगानीमा जोखिम हुन्छ; प्रतिफल निश्चित हुँदैन। — ACL Agro Farm Ltd., Kathmandu</p>
-    </aside>
+    <div class="pills fade-up fu4">
+      <span><svg><use href="#i-check"/></svg>Up to <b>Rs. 50 Lakh</b> interest-free</span>
+      <span><svg><use href="#i-check"/></svg>Profit share <b>60% / 40%</b></span>
+      <span><svg><use href="#i-check"/></svg>Guaranteed buyer for your produce</span>
+    </div>
   </div>
   <div class="dots" id="dots"></div>
   <div class="scroll-cue">SCROLL</div>
@@ -599,11 +597,11 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 <!-- ============ STATS ============ -->
 <section class="stats"><div class="w">
   <div class="stat-grid rv">
-    <div class="stat"><b data-count="5" data-suf="">0</b><span>Provinces</span><small>प्रदेश – पहिलो चरण</small></div>
-    <div class="stat"><b data-count="31">0</b><span>Districts</span><small>जिल्ला नेटवर्क</small></div>
-    <div class="stat"><b data-count="14">0</b><span>Cold Stores</span><small>शीत भण्डार योजना</small></div>
-    <div class="stat"><b data-count="753" data-suf="">0</b><span>Local Governments</span><small>दीर्घकालीन लक्ष्य</small></div>
-    <div class="stat"><b data-count="60" data-suf="%">0</b><span>Profit to Farmer</span><small>किसानको हिस्सा</small></div>
+    <div class="stat"><b data-count="5" data-suf="">0</b><span>Provinces</span><small>Phase one</small></div>
+    <div class="stat"><b data-count="31">0</b><span>Districts</span><small>Branch network</small></div>
+    <div class="stat"><b data-count="14">0</b><span>Cold Stores</span><small>Planned network</small></div>
+    <div class="stat"><b data-count="100" data-suf="">0</b><span>Target per District</span><small>Partner farms</small></div>
+    <div class="stat"><b class="pair"><i data-count="60" data-suf="%">0</i><em>/</em><i data-count="40" data-suf="%">0</i></b><span>Profit Share</span><small>Farmer / Company</small></div>
   </div>
 </div></section>
 
@@ -616,7 +614,7 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
     <div class="tag"><b>1</b><small>Integrated Network<br/>for all of Nepal</small></div>
   </div>
   <div class="rv r">
-    <span class="eyebrow">Who We Are · हामी को हौं</span>
+    <span class="eyebrow">Who We Are</span>
     <h2 class="h2">Turning Nepal's farms into <em>modern, profitable businesses</em></h2>
     <p class="lead">ACL Agro Farm Ltd. is a Kathmandu-based agriculture company. We plan, finance and build modern farms with local farmers, then buy and market what they grow. Our goal is simple: keep young Nepalis farming at home with a fair income, and make ACL Nepal's No. 1 integrated agriculture network.</p>
     <div class="ab-pts">
@@ -632,47 +630,47 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 
 <!-- ============ WHO WE SERVE ============ -->
 <section class="sec serve"><div class="w">
-  <div class="center rv"><span class="eyebrow">Who We Serve · हामी कसका लागि</span>
+  <div class="center rv"><span class="eyebrow">Who We Serve</span>
     <h2 class="h2">There is a place for <em>everyone</em> in our network</h2></div>
   <div class="sr-grid">
-    <div class="sr rv d1"><span class="ico"><svg><use href="#i-sprout"/></svg></span><h4>Farmers &amp; Landowners</h4><span class="np">किसान तथा जग्गाधनी</span><p>Have 5 kattha or more? We invest, build the farm and buy what you grow.</p><a href="investment-apply.html">Become a partner <svg><use href="#i-arrow"/></svg></a></div>
-    <div class="sr rv d2"><span class="ico"><svg><use href="#i-home"/></svg></span><h4>City Homeowners</h4><span class="np">सहरी घरधनी</span><p>Grow fresh, chemical-free vegetables on your own rooftop with our hydroponic setup.</p><a href="#contact">Plan my rooftop <svg><use href="#i-arrow"/></svg></a></div>
-    <div class="sr rv d3"><span class="ico"><svg><use href="#i-chart"/></svg></span><h4>Investors</h4><span class="np">लगानीकर्ता</span><p>Invest in real, productive agriculture projects with transparent records.</p><a href="investment.html">See opportunities <svg><use href="#i-arrow"/></svg></a></div>
-    <div class="sr rv d4"><span class="ico"><svg><use href="#i-users"/></svg></span><h4>Branch &amp; Agent Partners</h4><span class="np">शाखा तथा एजेन्ट</span><p>Represent ACL in your district or municipality and grow with the network.</p><a href="agent-apply.html">Apply as agent <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="sr rv d1"><span class="ico"><svg><use href="#i-sprout"/></svg></span><h4>Farmers &amp; Landowners</h4><p>Have 5 kattha or more? We invest, build the farm and buy what you grow.</p><a href="investment-apply.html">Become a partner <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="sr rv d2"><span class="ico"><svg><use href="#i-home"/></svg></span><h4>City Homeowners</h4><p>Grow fresh, chemical-free vegetables on your own rooftop with our hydroponic setup.</p><a href="#contact">Plan my rooftop <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="sr rv d3"><span class="ico"><svg><use href="#i-chart"/></svg></span><h4>Investors</h4><p>Invest in real, productive agriculture projects with transparent records.</p><a href="investment.html">See opportunities <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="sr rv d4"><span class="ico"><svg><use href="#i-users"/></svg></span><h4>Branch &amp; Agent Partners</h4><p>Represent ACL in your district or municipality and grow with the network.</p><a href="agent-apply.html">Apply as agent <svg><use href="#i-arrow"/></svg></a></div>
   </div>
 </div></section>
 <!-- ============ SERVICES ============ -->
 <section class="sec services" id="services"><div class="w">
   <div class="sv-head">
-    <div class="rv"><span class="eyebrow">Our Services · हाम्रा सेवा</span><h2 class="h2">Four ways we <em>grow with you</em></h2></div>
+    <div class="rv"><span class="eyebrow">Our Services</span><h2 class="h2">Four ways we <em>grow with you</em></h2></div>
     <p class="lead rv d2">Proven systems that use less land and water, produce more, and reach the market fresh.</p>
   </div>
   <div class="sv-grid">
     <a class="sv rv d1" href="services.html" data-tilt>
       <img src="assets/images/home/a1.webp" alt="Modern integrated farm in Nepal" loading="lazy" />
       <span class="num">01</span>
-      <div class="in"><h3>Modern Farming</h3><div class="np-t">आधुनिक खेती</div>
+      <div class="in"><h3>Modern Farming</h3><div class="np-t">Farm partnership</div>
         <p>We prepare the farm, bring the technology and investment; you run it. Vegetables, livestock, fodder and fish planned for year-round income.</p>
         <span class="go">Learn more <svg><use href="#i-arrow"/></svg></span></div>
     </a>
     <a class="sv rv d2" href="hydroponic-farming.html" data-tilt>
       <img src="assets/images/home/s4.webp" alt="Hydroponic greenhouse with leafy vegetables" loading="lazy" />
       <span class="num">02</span>
-      <div class="in"><h3>Hydroponic Farming</h3><div class="np-t">माटोबिनाको खेती</div>
+      <div class="in"><h3>Hydroponic Farming</h3><div class="np-t">Soil-free growing</div>
         <p>Soil-free growing in controlled greenhouses: clean, pesticide-free greens with far less water and up to several harvests a year.</p>
         <span class="go">Learn more <svg><use href="#i-arrow"/></svg></span></div>
     </a>
     <a class="sv rv d3" href="services.html" data-tilt>
       <img src="assets/images/home/s5.webp" alt="Fresh vegetables grown with modern methods" loading="lazy" />
       <span class="num">03</span>
-      <div class="in"><h3>City Rooftop Farming</h3><div class="np-t">सहरी छत खेती</div>
+      <div class="in"><h3>City Rooftop Farming</h3><div class="np-t">Urban gardens</div>
         <p>Turn empty rooftops in Kathmandu, Pokhara and other cities into fresh, chemical-free vegetable gardens for your family.</p>
         <span class="go">Learn more <svg><use href="#i-arrow"/></svg></span></div>
     </a>
     <a class="sv rv d4" href="cold-storage.html" data-tilt>
       <img src="assets/images/home/q10.webp" alt="Cold storage room with produce racks" loading="lazy" />
       <span class="num">04</span>
-      <div class="in"><h3>Cold Storage</h3><div class="np-t">शीत भण्डार</div>
+      <div class="in"><h3>Cold Storage</h3><div class="np-t">Post-harvest care</div>
         <p>District cold stores that cut post-harvest losses, hold produce until prices are fair, and link farms to markets.</p>
         <span class="go">Learn more <svg><use href="#i-arrow"/></svg></span></div>
     </a>
@@ -689,28 +687,28 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 
 <!-- ============ PARTNERSHIP ============ -->
 <section class="sec partner" id="partner"><div class="w">
-  <div class="center rv"><span class="eyebrow">Partner Farmer Model · साझेदार किसान</span>
+  <div class="center rv"><span class="eyebrow">Partner Farmer Model</span>
     <h2 class="h2">You bring the land. <em>We bring everything else.</em></h2>
     <p class="lead">A simple, transparent model built so that farmers can become self-employed at home instead of leaving for work abroad.</p></div>
   <div class="pt-grid">
     <div class="steps" id="steps"><span class="bar"></span>
-      <div class="step rv"><span class="n">01</span><div class="c"><h5>Apply &amp; site visit <small>आवेदन</small></h5><p>Share your land details. Our team visits, checks soil, water and road access.</p></div></div>
-      <div class="step rv d1"><span class="n">02</span><div class="c"><h5>Agreement <small>सम्झौता</small></h5><p>A clear written agreement on roles, investment and profit sharing.</p></div></div>
-      <div class="step rv d2"><span class="n">03</span><div class="c"><h5>We build the farm <small>फार्म निर्माण</small></h5><p>ACL invests, brings technology and prepares the farm ready to produce.</p></div></div>
-      <div class="step rv d3"><span class="n">04</span><div class="c"><h5>You run it, we support <small>सञ्चालन</small></h5><p>Training, inputs and technical follow-up; the company carries the bank EMI.</p></div></div>
-      <div class="step rv d4"><span class="n">05</span><div class="c"><h5>We buy the produce <small>बजार ग्यारेन्टी</small></h5><p>ACL collects, stores and sells: in Nepal and, in time, for export.</p></div></div>
-      <div class="step rv d5"><span class="n">06</span><div class="c"><h5>Share the profit <small>नाफा बाँडफाँड</small></h5><p>60% to the operating farmer, 40% to the company, recorded in ACL AGRO ERP.</p></div></div>
+      <div class="step rv"><span class="n">01</span><div class="c"><h5>Apply &amp; site visit</h5><p>Share your land details. Our team visits, checks soil, water and road access.</p></div></div>
+      <div class="step rv d1"><span class="n">02</span><div class="c"><h5>Agreement</h5><p>A clear written agreement on roles, investment and profit sharing.</p></div></div>
+      <div class="step rv d2"><span class="n">03</span><div class="c"><h5>We build the farm</h5><p>ACL invests, brings technology and prepares the farm ready to produce.</p></div></div>
+      <div class="step rv d3"><span class="n">04</span><div class="c"><h5>You run it, we support</h5><p>Training, inputs and technical follow-up; the company carries the bank EMI.</p></div></div>
+      <div class="step rv d4"><span class="n">05</span><div class="c"><h5>We buy the produce</h5><p>ACL collects, stores and sells: in Nepal and, in time, for export.</p></div></div>
+      <div class="step rv d5"><span class="n">06</span><div class="c"><h5>Share the profit</h5><p>60% to the operating farmer, 40% to the company, recorded in ACL AGRO ERP.</p></div></div>
     </div>
     <div class="split rv z">
-      <h4 class="np" style="font-size:1.2rem">नाफा बाँडफाँड</h4>
+      <h4 style="font-size:1.1rem">Profit Sharing</h4>
       <div class="donut" id="donut">
         <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,.08)"/><circle class="a" cx="100" cy="100" r="80"/><circle class="b" cx="100" cy="100" r="80"/></svg>
         <div class="mid"><b>60/40</b><small>Profit split</small></div>
       </div>
       <div class="legend"><span><i style="background:var(--sun)"></i>60% Partner farmer</span><span><i style="background:var(--g5)"></i>40% ACL</span></div>
-      <div class="offer"><span>५ कट्ठा जग्गा भए</span><b>रु. ५० लाखसम्मको लगानी, बिना ब्याज!</b></div>
+      <div class="offer"><span>With just 5 kattha of land</span><b>Investment up to Rs. 50 Lakh, interest-free!</b></div>
       <a class="btn btn-glass" style="margin-top:20px" href="investment-apply.html">Apply as Partner Farmer <svg><use href="#i-arrow"/></svg></a>
-      <p class="risk2">कृषि लगानीमा जोखिम हुन्छ; प्रतिफल निश्चित हुँदैन। सर्त तथा सम्झौता लागू हुनेछ। — ACL Agro Farm Ltd., Kathmandu</p>
+      <p class="risk2">Agricultural investment carries risk; returns are not guaranteed. Terms and agreement apply. ACL Agro Farm Ltd., Kathmandu</p>
     </div>
   </div>
 </div></section>
@@ -718,7 +716,7 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 <!-- ============ NETWORK ============ -->
 <section class="sec network" id="network"><div class="w nw-grid">
   <div class="rv l">
-    <span class="eyebrow">National Network · राष्ट्रिय सञ्जाल</span>
+    <span class="eyebrow">National Network</span>
     <h2 class="h2">One connected network, <em>from farm to market</em></h2>
     <p class="lead">Farms, branches and cold stores linked together, so produce moves quickly and every farmer gets a buyer.</p>
     <div class="nw-list">
@@ -738,20 +736,20 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 
 <!-- ============ ROADMAP ============ -->
 <section class="sec roadmap" id="roadmap"><div class="w">
-  <div class="center rv"><span class="eyebrow">Roadmap 2027 – 2035 · कार्ययोजना</span>
+  <div class="center rv"><span class="eyebrow">Roadmap 2027 – 2035</span>
     <h2 class="h2">Our path to becoming <em>Nepal's No. 1</em></h2>
     <p class="lead">A step-by-step plan, growing only as fast as quality and trust allow.</p></div>
   <div class="rm" id="rm"><span class="fill"></span>
     <div class="rm-i rv d1"><div class="yr">2027</div><div class="card"><h5>Foundation</h5><ul><li>Flagship integrated farm</li><li>First partner farms</li><li>ACL AGRO ERP live</li></ul></div></div>
     <div class="rm-i rv d2"><div class="yr">2029</div><div class="card"><h5>Expansion</h5><ul><li>5 provinces, 31 districts</li><li>City rooftop farming</li><li>Cold store network</li></ul></div></div>
     <div class="rm-i rv d3"><div class="yr">2032</div><div class="card"><h5>National Brand</h5><ul><li>All 7 provinces</li><li>ACL produce in markets</li><li>First export shipments</li></ul></div></div>
-    <div class="rm-i rv d4"><div class="yr">2035</div><div class="card"><h5>No. 1 Network</h5><ul><li>Reach all 753 local governments</li><li>Thousands of self-employed farmers</li><li>Nepal's leading agri network</li></ul></div></div>
+    <div class="rm-i rv d4"><div class="yr">2035</div><div class="card"><h5>No. 1 Network</h5><ul><li>100 partner farms in every district</li><li>Thousands of self-employed farmers</li><li>Nepal's leading agri network</li></ul></div></div>
   </div>
 </div></section>
 
 <!-- ============ WHY ============ -->
 <section class="sec why"><div class="w">
-  <div class="center rv"><span class="eyebrow">Why ACL · किन ACL</span><h2 class="h2">Built on values <em>you can trust</em></h2></div>
+  <div class="center rv"><span class="eyebrow">Why ACL</span><h2 class="h2">Built on values <em>you can trust</em></h2></div>
   <div class="why-grid">
     <div class="wc rv d1"><span class="bn">01</span><span class="ico"><svg><use href="#i-shield"/></svg></span><h4>Integrity &amp; Transparency</h4><p>Written agreements, open accounts and honest communication with every partner.</p></div>
     <div class="wc rv d2"><span class="bn">02</span><span class="ico"><svg><use href="#i-chip"/></svg></span><h4>Modern Technology</h4><p>Hydroponics, greenhouses, smart irrigation and a digital ERP behind every farm.</p></div>
@@ -765,12 +763,12 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 <!-- ============ QUOTE ============ -->
 <section class="sec quote"><div class="w rv z">
   <div class="qm">“</div>
-  <blockquote>विदेश होइन, आफ्नै माटोमा पसिना बगाऔं। लगानी, प्रविधि र बजार हामी दिन्छौं, तपाईं खेती गर्नुहोस्।</blockquote>
+  <blockquote>Not abroad, but on our own soil. We bring the investment, the technology and the market; you bring the farming.</blockquote>
   <cite>— Managing Director, ACL Agro Farm Ltd.</cite>
 </div></section>
 
 <!-- ============ GALLERY ============ -->
-<section class="sec gallery"><div class="w center rv"><span class="eyebrow">Gallery · झलक</span><h2 class="h2">Life on <em>ACL farms</em></h2></div>
+<section class="sec gallery"><div class="w center rv"><span class="eyebrow">Gallery</span><h2 class="h2">Life on <em>ACL farms</em></h2></div>
   <div class="g-track">
     <div class="g-item"><img src="assets/images/home/s1.webp" alt="Integrated farm" loading="lazy"/><span>Integrated Farm</span></div>
     <div class="g-item"><img src="assets/images/home/s4.webp" alt="Hydroponics" loading="lazy"/><span>Hydroponics</span></div>
@@ -794,22 +792,22 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 
 <!-- ============ FAQ ============ -->
 <section class="sec faq" id="faq"><div class="w fq-grid">
-  <div class="rv l"><span class="eyebrow">FAQ · बारम्बार सोधिने प्रश्न</span>
+  <div class="rv l"><span class="eyebrow">FAQ</span>
     <h2 class="h2">Questions farmers <em>ask us most</em></h2>
     <p class="lead">Still unsure? Call or WhatsApp us, and we will explain everything in person.</p>
     <a class="btn btn-green" style="margin-top:18px" href="faq.html">All FAQs <svg><use href="#i-arrow"/></svg></a></div>
-  <div class="rv r"><div class="fq open"><button type="button" aria-expanded="true">साझेदार किसान बन्न कति जग्गा चाहिन्छ?<i>+</i></button><div class="ans"><div><p>कम्तीमा ५ कट्ठा जग्गा भए आवेदन दिन सकिन्छ। हाम्रो टोलीले जग्गा, पानी र बाटोको अवस्था हेरेर उपयुक्त खेती प्रणाली सिफारिस गर्छ।</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">फार्ममा लगानी कसले गर्छ?<i>+</i></button><div class="ans"><div><p>फार्म तयार गर्न आवश्यक लगानी र प्रविधि ACL ले ल्याउँछ। ५ कट्ठा जग्गामा रु. ५० लाखसम्मको लगानी बिना ब्याज उपलब्ध हुन्छ, र बैंकको EMI कम्पनीले तिर्छ। सर्तहरू सम्झौतामा स्पष्ट लेखिन्छन्।</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">नाफा कसरी बाँडिन्छ?<i>+</i></button><div class="ans"><div><p>फार्म सञ्चालन गर्ने साझेदार किसानले ६०% र कम्पनीले ४०% नाफा पाउँछन्। सबै हिसाब ACL AGRO ERP मा पारदर्शी रूपमा राखिन्छ।</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">उत्पादन कहाँ बेच्ने?<i>+</i></button><div class="ans"><div><p>उत्पादन ACL ले नै किन्छ। हाम्रो शीत भण्डार र बजार सञ्जालमार्फत नेपालभर बिक्री गरिन्छ, र भविष्यमा विदेश निर्यात गर्ने लक्ष्य छ।</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">आवेदन कसरी दिने?<i>+</i></button><div class="ans"><div><p>यही वेबसाइटको आवेदन फारम भर्नुहोस्, वा +977-9812093798 मा फोन / WhatsApp गर्नुहोस्। हाम्रो टोलीले सम्पर्क गरेर site visit को मिति तय गर्छ।</p></div></div></div>
-    <p class="risk2" style="color:var(--mute)">कृषि लगानीमा जोखिम हुन्छ; प्रतिफल निश्चित हुँदैन। — ACL Agro Farm Ltd., Kathmandu</p></div>
+  <div class="rv r"><div class="fq open"><button type="button" aria-expanded="true">How much land do I need to become a partner farmer?<i>+</i></button><div class="ans"><div><p>You can apply with at least 5 kattha of land. Our team checks the land, water and road access, then recommends the right farming system.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">Who invests in the farm?<i>+</i></button><div class="ans"><div><p>ACL brings the investment and technology to set up the farm. On 5 kattha, up to Rs. 50 Lakh of interest-free investment is available, and the company pays the bank EMI. All terms are written clearly in the agreement.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">How is the profit shared?<i>+</i></button><div class="ans"><div><p>The operating partner farmer receives 60% and the company receives 40% of the profit. All accounts are kept transparently in ACL AGRO ERP.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">Who buys the produce?<i>+</i></button><div class="ans"><div><p>ACL buys the produce and sells it across Nepal through our cold storage and market network, with the aim of exporting abroad in future.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false">How do I apply?<i>+</i></button><div class="ans"><div><p>Fill in the application form on this website, or call / WhatsApp +977-9812093798. Our team will contact you and fix a date for the site visit.</p></div></div></div>
+    <p class="risk2" style="color:var(--mute)">Agricultural investment carries risk; returns are not guaranteed. Terms and agreement apply. ACL Agro Farm Ltd., Kathmandu</p></div>
 </div></section>
 <div class="cta-band"><div class="w">
-  <div><h3>तपाईंको जग्गा, हाम्रो लगानी — सँगै बनाऔं समृद्ध नेपाल।</h3><p>Talk to our team today. Free consultation for landowners and farmers.</p></div>
+  <div><h3>Your land, our investment. Together, let's build a prosperous Nepal.</h3><p>Talk to our team today. Free consultation for landowners and farmers.</p></div>
   <a class="btn btn-green" href="tel:+9779812093798"><svg><use href="#i-phone"/></svg> +977-9812093798</a>
 </div></div>
 
 <!-- ============ CONTACT ============ -->
 <section class="sec contact" id="contact"><div class="w ct-grid">
   <div class="ct-info rv l">
-    <span class="eyebrow" style="color:var(--sun)">Contact · सम्पर्क</span>
+    <span class="eyebrow" style="color:var(--sun)">Contact</span>
     <h2 class="h2" style="color:#fff">Let's grow <em>together</em></h2>
     <p class="lead">Questions about partnership, rooftop farming or cold storage? Send us a message and our team will call you back.</p>
     <div class="ct-row"><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small>Head Office</small>Dillibazar, Kathmandu, Nepal</div></div>
@@ -846,14 +844,14 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
 <footer><div class="w">
   <div class="ft">
     <div>
-      <a href="index.html" class="brand" style="display:inline-flex"><img src="assets/images/home/logo-wide.webp" alt="ACL Agro logo" width="140" height="52" style="height:52px" /></a>
+      <a href="index.html" class="brand" style="display:inline-flex"><img src="assets/images/home/logo-clean.png" alt="ACL Agro logo" width="186" height="56" /></a>
       <p style="margin-top:18px;font-size:.92rem">Building Nepal's integrated agriculture network: modern farms, hydroponics, rooftop gardens and cold storage, with farmers as partners.</p>
     </div>
     <div><h6>Company</h6><ul><li><a href="about.html">About Us</a></li><li><a href="projects.html">Projects</a></li><li><a href="investment.html">Investment</a></li><li><a href="agent-apply.html">Become an Agent</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
     <div><h6>Services</h6><ul><li><a href="services.html">Modern Farming</a></li><li><a href="hydroponic-farming.html">Hydroponic Farming</a></li><li><a href="services.html">Rooftop Farming</a></li><li><a href="cold-storage.html">Cold Storage</a></li><li><a href="dairy-farming.html">Dairy Farming</a></li><li><a href="fodder-production.html">Fodder Production</a></li></ul></div>
     <div><h6>Contact</h6><ul><li>Dillibazar, Kathmandu, Nepal</li><li><a href="tel:+9779812093798">+977-9812093798</a></li><li><a href="mailto:info@aclagrofarm.com">info@aclagrofarm.com</a></li><li><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></li></ul></div>
   </div>
-  <div class="fb"><span>© <span id="yr">2026</span> ACL Agro Farm Ltd. All rights reserved.</span><span class="np">हरित फार्म · स्वस्थ जीवन · समृद्ध भविष्य</span></div>
+  <div class="fb"><span>© <span id="yr">2026</span> ACL Agro Farm Ltd. All rights reserved.</span><span>Green Farm · Healthy Life · Prosperous Future</span></div>
 </div></footer>
 
 <a class="wa" href="https://wa.me/9779812093798?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20ACL%20Agro%20Farm." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
@@ -888,6 +886,11 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
     else{ci++; if(ci>=words[wi].length){del=true;tEl.textContent=words[wi];return setTimeout(type,2000)}}
     tEl.textContent=words[wi].slice(0,Math.max(ci,0));setTimeout(type,del?45:85)})();
   setTimeout(()=>{},0);
+
+  /* keep the headline on one line on wide screens */
+  const hh=$('#hh');
+  function fitH(){hh.style.fontSize='';if(innerWidth<=960)return;const max=hh.parentElement.clientWidth;let f=parseFloat(getComputedStyle(hh).fontSize);while(hh.scrollWidth>max&&f>16){f-=1;hh.style.fontSize=f+'px'}}
+  fitH();addEventListener('resize',fitH);document.fonts&&document.fonts.ready.then(fitH);
 
   /* falling leaves canvas */
   const cv=$('#leaves'), cx=cv.getContext('2d'); let W,H,leaves=[];
@@ -966,7 +969,7 @@ footer .fb{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding:22p
     if(d.name.trim().length<2||!d.phone.trim()||d.message.trim().length<10){m.textContent='Please enter your name, phone and a message (at least 10 characters).';m.className='f-msg err';return}
     const btn=f.querySelector('button');btn.disabled=true;btn.style.opacity=.7;
     try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({branchType:'head',name:d.name,phone:d.phone,email:d.email,subject:d.subject,message:d.message})});
-      if(!r.ok)throw 0; f.reset(); m.textContent='धन्यवाद! Your message has been sent. Our team will contact you soon.'; m.className='f-msg ok';}
+      if(!r.ok)throw 0; f.reset(); m.textContent='Thank you! Your message has been sent. Our team will contact you soon.'; m.className='f-msg ok';}
     catch(_){m.innerHTML='Could not send right now. Please call <a href="tel:+9779812093798"><b>+977-9812093798</b></a> or message us on WhatsApp.';m.className='f-msg err'}
     btn.disabled=false;btn.style.opacity=1});
 })();
